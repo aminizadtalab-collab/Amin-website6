@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آتلیه کت و شلوار الماس</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Vazirmatn', sans-serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3730a3 50%, #1e1b4b 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(45deg, #d97706, #f59e0b);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background: linear-gradient(45deg, #b45309, #d97706);
+            transform: translateY(-2px);
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .product-card {
+            background: linear-gradient(145deg, #ffffff, #f8fafc);
+            border: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4 space-x-reverse">
+                    <div class="w-12 h-12 bg-gradient-to-br from-blue-600 to-purple-700 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">💎</span>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gray-800">آتلیه الماس</h1>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8 space-x-reverse">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">خانه</a>
+                    <a href="#products" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">محصولات</a>
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">خدمات</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">درباره ما</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">تماس</a>
+                </nav>
+                
+                <button class="md:hidden text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-6 text-center fade-in">
+            <h2 class="text-5xl font-bold mb-6">کت و شلوار رسمی با کیفیت برتر</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto leading-relaxed">
+                با بیش از ۲۰ سال تجربه در خیاطی، بهترین کت و شلوارهای رسمی را با دوخت دستی و کیفیت بی‌نظیر ارائه می‌دهیم
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="btn-primary text-white px-8 py-4 rounded-lg font-semibold text-lg shadow-lg">
+                    مشاهده محصولات
+                </button>
+                <button class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-blue-800 transition-all">
+                    تماس با ما
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-gray-800 mb-4">محصولات ما</h3>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    مجموعه‌ای از بهترین کت و شلوارهای رسمی با طراحی مدرن و کیفیت عالی
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card rounded-xl p-6 card-hover">
+                    <div class="w-full h-64 bg-gradient-to-br from-gray-800 to-gray-900 rounded-lg mb-6 flex items-center justify-center">
+                        <span class="text-6xl">👔</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">کت و شلوار کلاسیک</h4>
+                    <p class="text-gray-600 mb-4">کت و شلوار رسمی با طراحی کلاسیک و دوخت دستی</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-blue-600">۲,۵۰۰,۰۰۰ تومان</span>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                            سفارش
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card rounded-xl p-6 card-hover">
+                    <div class="w-full h-64 bg-gradient-to-br from-blue-800 to-blue-900 rounded-lg mb-6 flex items-center justify-center">
+                        <span class="text-6xl">🤵</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">کت و شلوار مجلسی</h4>
+                    <p class="text-gray-600 mb-4">مناسب برای مراسم خاص و مجالس رسمی</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-blue-600">۳,۲۰۰,۰۰۰ تومان</span>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                            سفارش
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card rounded-xl p-6 card-hover">
+                    <div class="w-full h-64 bg-gradient-to-br from-purple-800 to-purple-900 rounded-lg mb-6 flex items-center justify-center">
+                        <span class="text-6xl">💼</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">کت و شلوار اداری</h4>
+                    <p class="text-gray-600 mb-4">مناسب برای محیط کار و جلسات اداری</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-blue-600">۲,۸۰۰,۰۰۰ تومان</span>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                            سفارش
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-gray-800 mb-4">خدمات ما</h3>
+                <p class="text-gray-600 text-lg">خدمات کامل خیاطی و دوخت</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">✂️</span>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-800 mb-2">دوخت سفارشی</h4>
+                    <p class="text-gray-600">دوخت کت و شلوار بر اساس سایز و سلیقه شما</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">📏</span>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-800 mb-2">اندازه‌گیری دقیق</h4>
+                    <p class="text-gray-600">اندازه‌گیری حرفه‌ای برای بهترین برازش</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🔧</span>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-800 mb-2">تعمیر و اصلاح</h4>
+                    <p class="text-gray-600">تعمیر و اصلاح لباس‌های موجود</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 text-center card-hover">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🚚</span>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-800 mb-2">ارسال رایگان</h4>
+                    <p class="text-gray-600">ارسال رایگان در سراسر تهران</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-4xl font-bold text-gray-800 mb-6">درباره آتلیه الماس</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                        آتلیه الماس با بیش از ۲۰ سال تجربه در زمینه خیاطی و دوخت کت و شلوار، یکی از معتبرترین آتلیه‌های تهران محسوب می‌شود. ما با استفاده از بهترین پارچه‌ها و تکنیک‌های مدرن دوخت، محصولاتی با کیفیت بی‌نظیر ارائه می‌دهیم.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                        تیم ما متشکل از خیاط‌های ماهر و با تجربه است که هر کت و شلوار را با دقت و ظرافت خاصی می‌دوزند تا شما بهترین ظاهر را داشته باشید.
+                    </p>
+                    <div class="flex space-x-8 space-x-reverse">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600">۲۰+</div>
+                            <div class="text-gray-600">سال تجربه</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600">۵۰۰۰+</div>
+                            <div class="text-gray-600">مشتری راضی</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600">۱۰۰%</div>
+                            <div class="text-gray-600">کیفیت تضمینی</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-blue-600 to-purple-700 rounded-2xl p-8 text-white">
+                    <div class="text-center">
+                        <span class="text-8xl mb-4 block">🏆</span>
+                        <h4 class="text-2xl font-bold mb-4">چرا آتلیه الماس؟</h4>
+                        <ul class="text-right space-y-3">
+                            <li class="flex items-center">
+                                <span class="ml-3">✓</span>
+                                کیفیت بی‌نظیر و تضمینی
+                            </li>
+                            <li class="flex items-center">
+                                <span class="ml-3">✓</span>
+                                قیمت مناسب و رقابتی
+                            </li>
+                            <li class="flex items-center">
+                                <span class="ml-3">✓</span>
+                                تحویل سریع و به موقع
+                            </li>
+                            <li class="flex items-center">
+                                <span class="ml-3">✓</span>
+                                خدمات پس از فروش
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-gray-800 mb-4">تماس با ما</h3>
+                <p class="text-gray-600 text-lg">برای سفارش یا مشاوره با ما در تماس باشید</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="bg-white rounded-xl p-8">
+                    <h4 class="text-2xl font-bold text-gray-800 mb-6">فرم تماس</h4>
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">نام و نام خانوادگی</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="نام خود را وارد کنید">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">شماره تماس</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="۰۹۱۲۳۴۵۶۷۸۹">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">پیام شما</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="پیام خود را بنویسید..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full btn-primary text-white py-3 rounded-lg font-semibold text-lg">
+                            ارسال پیام
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="space-y-8">
+                    <div class="bg-white rounded-xl p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center ml-4">
+                                <span class="text-xl">📍</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">آدرس</h5>
+                                <p class="text-gray-600">تهران، خیابان ولیعصر، پلاک ۱۲۳</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center ml-4">
+                                <span class="text-xl">📞</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">تلفن</h5>
+                                <p class="text-gray-600">۰۲۱-۱۲۳۴۵۶۷۸</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center ml-4">
+                                <span class="text-xl">🕐</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">ساعات کاری</h5>
+                                <p class="text-gray-600">شنبه تا پنج‌شنبه: ۹ تا ۱۸</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-4 space-x-reverse mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-600 to-purple-700 rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold">💎</span>
+                        </div>
+                        <h5 class="text-xl font-bold">آتلیه الماس</h5>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        بهترین کت و شلوارهای رسمی با کیفیت بی‌نظیر و دوخت دستی
+                    </p>
+                </div>
+                
+                <div>
+                    <h6 class="font-semibold mb-4">لینک‌های مفید</h6>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">خانه</a></li>
+                        <li><a href="#products" class="hover:text-white transition-colors">محصولات</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">خدمات</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">درباره ما</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h6 class="font-semibold mb-4">شبکه‌های اجتماعی</h6>
+                    <div class="flex space-x-4 space-x-reverse">
+                        <a href="#" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                            <span>📘</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-pink-600 rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors">
+                            <span>📷</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-blue-400 rounded-full flex items-center justify-center hover:bg-blue-500 transition-colors">
+                            <span>🐦</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; ۱۴۰۳ آتلیه الماس. تمامی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('پیام شما با موفقیت ارسال شد! به زودی با شما تماس خواهیم گرفت.');
+            this.reset();
+        });
+
+        // Product order buttons
+        document.querySelectorAll('button:contains("سفارش")').forEach(button => {
+            button.addEventListener('click', function() {
+                alert('برای ثبت سفارش لطفاً با شماره ۰۲۱-۱۲۳۴۵۶۷۸ تماس بگیرید یا از فرم تماس استفاده کنید.');
+            });
+        });
+
+        // Hero buttons functionality
+        document.querySelector('.btn-primary').addEventListener('click', function() {
+            document.querySelector('#products').scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+
+        document.querySelector('button:contains("تماس با ما")').addEventListener('click', function() {
+            document.querySelector('#contact').scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97cdce69f0e5b909',t:'MTc1NzQ5NTU3NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
